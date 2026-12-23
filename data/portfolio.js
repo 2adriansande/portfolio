@@ -87,5 +87,14 @@ export const SKILLS = {
 export const TIMELINE = {
   Education: [["BS Computer Science", "Technological Institute of the Philippines, 2023-Present"]],
   Experience: [],
-  Achievements: [],
+  Achievements: [
+    ["Claude Code 101", "Claude Academy, December 2026"],
+    ["AI Fluency: Framework and Foundations", "Claude Academy, December 2026"],
+    ["AWS Databases for Agentic AI Demonstrated", "AWS, December 2026"],
+    ["Problem Solving and Innovation - Job Ready", "Skills Development Network, November 2026"],
+    ["Employer Information Session: Co-work, Co-exist (Alliance Software Inc.)", "TIP Career Center, S.Y. 2026-2027"],
+    ["Smart Conversations Start Here: Chatbots Powered by Next.js", "TIP Manila, October 2025"],
+    ["2nd Place, Future Frontiers: AI Ideathon for #AILiteracy", "DashoContent, October 2024"],
+    ["1st Place, INNOV8: Pitch Your Future", "2024"],
+  ],
 };
